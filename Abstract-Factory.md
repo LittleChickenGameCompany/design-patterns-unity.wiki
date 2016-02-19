@@ -11,4 +11,4 @@ Provide an interface for creating families of related or dependent objects witho
 Let's say we have a gun class that can be set to shoot a type of projectile. To be able to add additional projectile types without having to alter the gun's implementation, the gun is going to have to reference an abstraction of the projectile it is going to shoot. But to instantiate the projectile without having the concrete type in the implementation of the gun, the gun is going to need a separate element that instantiates the projectiles for it. This element is called an Abstract Factory.
 
 ![Abstract Factory Gun Example](http://i.imgur.com/0PfZwSH.gif)
-![Abstract Factory](http://i.imgur.com/uAB1ecY.png)
+![Abstract Factory](http://i.imgur.com/lontgqi.png)
