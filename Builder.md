@@ -8,8 +8,10 @@
 Separate the construction of a complex object from its representation so that the same construction process can create different representations.
 
 ## Example
-We want to be able to draw a bunch of shapes. The interaction of creating those shapes will remain the same, but we'll want to switch between multiple representations of those shapes, in this case a 2d and a 3d representation. We'll have to separate the logic of constructing the representation from the interaction.
+Let's say we want to be able to draw a bunch of shapes. The user input to create those shapes will remain the same but we'll want to switch between multiple representations of those shapes. In this case a 2d and a 3d representation. We'll have to separate the logic of constructing the representation from the interaction.
 
-_something about director and builder in this example, and the builder being abstract_
+The builder patterns provides a clear and distinctive solution for this problem. An Abstract Builder class will define the functionality of adding the shapes. Two implementation classes will do so in their own unique manner (either 2d or 3d). A director class will then use the Abstract Builder of choice based on user input.
 
-![Builder Cubes Example](http://i.imgur.com/rxOMJGJ.gif)
+By making the Abstract Builder class store its history of actions, we can easily repeat 
+
+![Builder Cubes Example](http://i.imgur.com/YjUlfpv.gif)
