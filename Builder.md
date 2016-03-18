@@ -13,4 +13,4 @@ Let's say we want to be able to draw a bunch of shapes. The construction (user i
 The builder pattern provides a clear solution for this problem. An abstract Builder class will demand an implementation of constructing the shapes. Builder implementation classes will have their own unique implementations (in our case, a Flat and a Pop implementation). A director class will then use the Builder of choice stored in as the abstract type so it can easily be refactored and even switched during run-time.
 
 ![Builder Cubes Example](http://i.imgur.com/YjUlfpv.gif)
-![Builder UML](http://i.imgur.com/mveE8b6.png)
+![Builder](http://i.imgur.com/mveE8b6.png)
