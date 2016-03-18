@@ -1,4 +1,4 @@
-# Builder (work in progress)
+# Builder
 
 ## References
 * [source-making](https://sourcemaking.com/design_patterns/builder)
